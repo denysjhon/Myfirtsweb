@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@display=swap" rel="stylesheet" <meta
+        charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Día del Padre</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: monospace;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background: linear-gradient(180deg, #000000, #111111, #1a1a1a);
+        }
+
+        /* EFECTO DE TRUENO */
+        .flash {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            animation: trueno 3s infinite ease-in;
+            pointer-events: none;
+            background-image: url("https://png.pngtree.com/background/20230612/original/pngtree-thunder-sky-background-picture-image_3188706.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        @keyframes trueno {
+            0% {
+                opacity: 1;
+            }
+
+            1% {
+                opacity: 0.5;
+            }
+
+            2% {
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 0.2;
+            }
+
+            11% {
+                opacity: 0.8;
+            }
+
+            12% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+        /* CONTENEDOR PRINCIPAL */
+        .container {
+            position: relative;
+            z-index: 2;
+            width: 70%;
+            max-width: 1000px;
+            padding: 60px;
+            border-radius: 30px;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 50px rgba(255, 255, 255, 0.2);
+            text-align: center;
+            color: white;
+            animation: flotar 4s ease-in-out infinite;
+        }
+
+        /* ANIMACION */
+        @keyframes flotar {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        /* TITULO */
+        .container h1 {
+            font-size: 70px;
+            margin-bottom: 30px;
+            color: #FFD700;
+            text-shadow: 0 0 20px #FFD700;
+        }
+
+        /* TEXTO */
+        .container p {
+            font-size: 32px;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+
+        /* BOTON */
+        .btn {
+            padding: 22px 60px;
+            border: none;
+            border-radius: 60px;
+            background: #FFD700;
+            color: black;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.4s;
+            box-shadow: 0 0 30px #FFD700;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            background: white;
+        }
+
+        /* MENSAJE */
+        #mensaje {
+            margin-top: 30px;
+            font-size: 32px;
+            color: #FFD700;
+            display: none;
+            animation: aparecer 1s;
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- EFECTO TRUENO -->
+    <div class="flash"></div>
+
+    <!-- CONTENIDO -->
+    <section class="container">
+
+        <h1>👔 Feliz Día del Padre 👔</h1>
+
+        <p>
+            Gracias por ser un gran padre. <br><br>
+
+            Tu amor, dedicación y esfuerzo hacen del mundo un lugar mejor.
+            Hoy celebramos a todos los padres increíbles que siempre están
+            presentes en nuestras vidas ❤️
+        </p>
+
+        <button class="btn" onclick="closePage()">
+            GRACIAS
+        </button>
+
+        <div id="mensaje">
+            Cerrando pestaña...
+        </div>
+
+    </section>
+
+    <script>
+
+        const closePage = () => {
+
+            document.getElementById("mensaje").style.display = "block";
+
+            setTimeout(function () {
+
+                window.close();
+
+            }, 2000);
+        }
+
+        console.log("[LOAD-PAGE]");
+
+    </script>
+
+</body>
+
+</html>

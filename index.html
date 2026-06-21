@@ -32,7 +32,7 @@
             height: 100%;
             animation: trueno 3s infinite ease-in;
             pointer-events: none;
-            background-image: url("https://png.pngtree.com/background/20230612/original/pngtree-thunder-sky-background-picture-image_3188706.jpg");
+            background-image: url("images/day-father.png");
             background-repeat: no-repeat;
             background-size: cover;
         }
@@ -100,7 +100,7 @@
 
         /* TITULO */
         .container h1 {
-            font-size: 70px;
+            font-size: 2rem;
             margin-bottom: 30px;
             color: #FFD700;
             text-shadow: 0 0 20px #FFD700;
@@ -108,7 +108,7 @@
 
         /* TEXTO */
         .container p {
-            font-size: 32px;
+            font-size: 2rem;
             line-height: 1.8;
             margin-bottom: 40px;
         }
@@ -120,7 +120,7 @@
             border-radius: 60px;
             background: #FFD700;
             color: black;
-            font-size: 28px;
+            font-size: 1.5rem;
             font-weight: bold;
             cursor: pointer;
             transition: 0.4s;
@@ -135,7 +135,7 @@
         /* MENSAJE */
         #mensaje {
             margin-top: 30px;
-            font-size: 32px;
+            font-size: 2rem;
             color: #FFD700;
             display: none;
             animation: aparecer 1s;
@@ -148,6 +148,64 @@
 
             to {
                 opacity: 1;
+            }
+        }
+
+        @media only screen and (max-width: 980px) {
+            .container {
+                width: 80%;
+                padding: 40px;
+            }
+
+            .container h1 {
+                font-size: 1.5rem;
+                margin-bottom: 20px;
+            }
+
+            .container p {
+                font-size: 1.5rem;
+                line-height: 1;
+                margin-bottom: 20px;
+            }
+
+            .btn {
+                padding: 20px 40px;
+                font-size: 1.5rem;
+            }
+
+            #mensaje {
+                font-size: 1.5rem;
+            }
+        }
+
+        @media only screen and (max-width: 420px) {
+
+            .flash {
+                background-image: url("images/day-father-mobile.png");
+            }
+
+            .container {
+                width: 90%;
+                padding: 20px;
+            }
+
+            .container h1 {
+                font-size: 1.2rem;
+                margin-bottom: 20px;
+            }
+
+            .container p {
+                font-size: 1.2rem;
+                margin-bottom: 20px;
+            }
+
+            .btn {
+                padding: 10px 20px;
+                font-size: 1.2rem;
+            }
+
+            #mensaje {
+                font-size: 1.2rem;
             }
         }
     </style>
@@ -164,7 +222,7 @@
         <h1>👔 Feliz Día del Padre 👔</h1>
 
         <p>
-            Gracias por ser un gran padre. <br><br>
+            Gracias por ser un gran padre. <br />
 
             Tu amor, dedicación y esfuerzo hacen del mundo un lugar mejor.
             Hoy celebramos a todos los padres increíbles que siempre están
